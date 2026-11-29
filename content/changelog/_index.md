@@ -7,19 +7,20 @@ All notable changes to this "human experiment" will be documented in this file.
 
 ## 2026-11
 ### First
-- Well first in a long time, did a ~40 min car trip wituout GPS help, just using muhh brains (2026-11-01). 
+- Well first in a long time, did a ~40 min car trip wituout GPS help, just using muhh brains (2026-11-01).
+- pet Benny the snail wheel time unlock (2026-11-29).
 
 ### Change
 - Tried making flax-chia-bread with olive oil instead of coconut oil just to try it. Was still room temperature stable amazingly. (2026-11-02).
 
 ### Logged 
-- Left my bag with wallet on citibike basket this morning because i was in a rush for an appointment and it was raining so I laid eVerything flat to protect against the rain. Luckily I remembered, sprted back and safely reclaimed the payload! (2026-11-06).
+- Left my bag with wallet on citibike basket this morning because i was in a rush for an appointment and it was raining so I laid everything flat to protect against the rain. Luckily I remembered, sprinted back and safely reclaimed the payload! (2026-11-06).
 
 ## 2026-10
 
 ### Changed
 - Begin switch from logseq to Obsidian (2026-10-06).
-- Switched to handmydown Fellowes shredder. Other broken for a while sadly (2026-10-04).
+- Switched to a hand-me-down Fellowes shredder. Other broken for a while sadly (2026-10-04).
 
 
 ### Firsts

@@ -101,11 +101,11 @@ menu:
     - identifier: handy
       name: handy
       url: /handy/
-      weight: 30
+      weight: 45
     - identifier: notes
       name: notes
       url: /note/
-      weight: 30
+      weight: 15
     - identifier: gooses
       name: silly-geese
       url: /goose/

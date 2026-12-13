@@ -5,6 +5,10 @@ robots: noindex, nofollow
 
 All notable changes to this "human experiment" will be documented in this file.
 
+## 2026-12
+### Added
+- Added a 3211 restic backup manifest around my immich (2026-12-12).
+
 ## 2026-11
 ### First
 - Well first in a long time, did a ~40 min car trip wituout GPS help, just using muhh brains (2026-11-01).

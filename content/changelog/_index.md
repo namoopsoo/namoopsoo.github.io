@@ -9,6 +9,9 @@ All notable changes to this "human experiment" will be documented in this file.
 ### Added
 - Added a 3211 restic backup manifest around my immich (2026-12-12).
 
+### Firsts
+- First try of AWS [textract](https://docs.aws.amazon.com/textract/latest/dg/what-is.html) `analyze_expense` my receipts. Wow this is crazy amazing ! (2026-12-14).
+
 ## 2026-11
 ### First
 - Well first in a long time, did a ~40 min car trip wituout GPS help, just using muhh brains (2026-11-01).

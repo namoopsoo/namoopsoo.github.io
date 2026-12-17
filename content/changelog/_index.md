@@ -11,6 +11,7 @@ All notable changes to this "human experiment" will be documented in this file.
 
 ### Firsts
 - First try of AWS [textract](https://docs.aws.amazon.com/textract/latest/dg/what-is.html) `analyze_expense` my receipts. Wow this is crazy amazing ! (2026-12-14).
+- First toastmaster icebreaker speech. (2026-12-16).
 
 ### Logged 
 - Pre-ordered a frame.work laptop (2026-12-14).

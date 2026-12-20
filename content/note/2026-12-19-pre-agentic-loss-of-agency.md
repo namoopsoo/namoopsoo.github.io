@@ -7,6 +7,9 @@ the gig economy predates LLMs  creqtive bifurcation by a long time. So how did r
 
 
 
+Working as intended, [1] contributes here
+
+https://youtu.be/Z6_ENp_fO_Y
 
 
 

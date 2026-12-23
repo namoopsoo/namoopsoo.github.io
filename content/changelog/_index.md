@@ -8,10 +8,12 @@ All notable changes to this "human experiment" will be documented in this file.
 ## 2026-12
 ### Added
 - Added a 3211 restic backup manifest around my immich (2026-12-12).
+- Raspberry Pi 3 with tailscale and motion for a snail cam during travel (2026-12-22).
 
 ### Firsts
 - First try of AWS [textract](https://docs.aws.amazon.com/textract/latest/dg/what-is.html) `analyze_expense` my receipts. Wow this is crazy amazing ! (2026-12-14).
 - First toastmaster icebreaker speech. (2026-12-16).
+- First citibike ebike with Away luggage in front, surprisingly fits perfectly! (2026-12-23).
 
 ### Logged 
 - Pre-ordered a frame.work laptop (2026-12-14).

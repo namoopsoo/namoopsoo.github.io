@@ -15,6 +15,9 @@ All notable changes to this "human experiment" will be documented in this file.
 - First toastmaster icebreaker speech. (2026-12-16).
 - First citibike ebike with Away luggage in front, surprisingly fits perfectly! (2026-12-23).
 
+### Changed
+- Migrated obsidian .png to .webp , to try to save space. Shaved off a 1.5G but then I realized lol I was also missing ~1.5G from an incomplete logseq git lfs pull migration haha (2026-12-19).
+
 ### Logged 
 - Pre-ordered a frame.work laptop (2026-12-14).
 

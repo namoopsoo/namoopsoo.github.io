@@ -13,7 +13,12 @@ All notable changes to this "human experiment" will be documented in this file.
 ### Firsts
 - First try of AWS [textract](https://docs.aws.amazon.com/textract/latest/dg/what-is.html) `analyze_expense` my receipts. Wow this is crazy amazing ! (2026-12-14).
 - First toastmaster icebreaker speech. (2026-12-16).
+- First time trying natiVe Obsidian record m4a audio note feature (2026-12-19).
 - First citibike ebike with Away luggage in front, surprisingly fits perfectly! (2026-12-23).
+- First time used the Parental Controls features on my home IOT router to block my TV MAC address after hours ! (2026-12-30).
+
+### Logged
+- Tried two speech to text models on my toast masters speech, faSter whisper and crisper whisper. Pretty cool on my ancient laptop.  (2026-12-19).
 
 ### Changed
 - Migrated obsidian .png to .webp , to try to save space. Shaved off a 1.5G but then I realized lol I was also missing ~1.5G from an incomplete logseq git lfs pull migration haha (2026-12-19).
